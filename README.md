@@ -112,12 +112,7 @@
   <img src="https://github-profile-trophy.vercel.app/?username=shaunmarv3&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="trophies" />
 </p>
 
----
 
-## 🔢 Visitors
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shaunmarv3&color=blue" alt="profile visits" />
-</p>
 
 
 
