@@ -38,7 +38,7 @@
   <a href="https://www.instagram.com/marvel_shaun3">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>&nbsp;&nbsp;
-  <a href="https://leetcode.com/shaunmarv3/">
+  <a href="https://leetcode.com/shaunmarv39/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>&nbsp;&nbsp;
   <a href="mailto:shaunmarvellrodrigues@gmail.com">
