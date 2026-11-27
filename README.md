@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Shaun+Marvell+Rodrigues;Full+Stack+Developer;AI+%26+Data+Science+Enthusiast;Always+Learning+New+Tech!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Shaun+Marvell+Rodrigues;Full+Stack+Developer;AI+%26+Data+Science+Undergrad;Build.+Break.+Fix.+Ship." alt="Hi, I'm Shaun Marvell Rodrigues. Full Stack Developer. AI & Data Science Undergrad. Build. Break. Fix. Ship." />
 </div>
 
 ---
@@ -12,12 +12,13 @@
 <table>
   <tr>
     <td width="60%">
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2000&pause=500&color=4ECDC4&multiline=true&width=500&height=120&lines=I'm+an+AI+%26+Data+Science+undergrad;passionate+Full+Stack+Developer;obsessed+with+creating+seamless;user+experiences" alt="About typing" />
+      Hi! I'm an <b>AI &amp; Data Science undergrad</b> and <b>full stack developer</b> from Udupi, India, obsessed with creating seamless user experiences.
       <br><br>
-      🔭 I'm currently working on <b>Web Applications</b><br>
-      🌱 Learning <b>Blockchain</b><br>
-      🧠 Deepening knowledge in <b>Machine Learning, Deep Learning, LLMs & Data Science</b><br>
-      💡 I believe in writing clean code and continuous learning
+      <i>The loop, on repeat:</i><br>
+      🔨 <b>Build.</b><br>
+      💥 <b>Break.</b><br>
+      🔧 <b>Fix.</b><br>
+      🚀 <b>Ship.</b>
     </td>
     <td width="40%" align="center">
       <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="200" alt="coding" style="border-radius: 15px;"/> 
@@ -38,7 +39,7 @@
   <a href="https://www.instagram.com/marvel_shaun3">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>&nbsp;&nbsp;
-  <a href="https://leetcode.com/shaunmarv39/">
+  <a href="https://leetcode.com/u/shaunmarv39/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>&nbsp;&nbsp;
   <a href="mailto:shaunmarvellrodrigues@gmail.com">
@@ -57,7 +58,7 @@
   <img alt="C" src="https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
   <img alt="C++" src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
   <img alt="Python" src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" />
 </p>
 
 <h3 style="text-align: center;">🎨 Frontend Development</h3>
@@ -71,25 +72,28 @@
 
 <h3 style="text-align: center;">🗄️ Backend & Databases</h3>
 <p align="center">
-  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white" />
-  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" />
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white" />
   <img alt="Neon" src="https://img.shields.io/badge/Neon-00FFA3?style=for-the-badge&logo=neon&logoColor=black" />
+  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white" />
 </p>
 
 <h3 style="text-align: center;">🤖 AI/ML & Data Science</h3>
 <p align="center">
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img alt="Pandas" src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" />
 </p>
 
 <h3 style="text-align: center;">🛠️ Tools & platforms</h3>
 <p align="center">
   <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
@@ -104,23 +108,14 @@
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=shaunmarv3&theme=dark&hide_border=false" alt="streak stats" />
+  <img src="https://streak-stats.demolab.com/?user=shaunmarv3&theme=dark&hide_border=false" alt="GitHub streak stats" />
 </p>
-
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shaunmarv3&theme=radical&no-frame=false&no-bg=false&margin-w=4" alt="trophies" />
-</p>
-
-
-
-
 
 ---
 
 ## ⚡ LeetCode Progress
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/Shaunmarv3?theme=dark&font=Space%20Mono&ext=heatmap" alt="LeetCode Stats" />
+  <a href="https://leetcode.com/u/shaunmarv39/"><img src="https://leetcard.jacoblin.cool/shaunmarv39?theme=dark&font=Space%20Mono&ext=heatmap" alt="LeetCode stats for shaunmarv39" /></a>
 </p>
 
 ---
