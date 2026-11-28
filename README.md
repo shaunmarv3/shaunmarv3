@@ -12,7 +12,7 @@
 <table>
   <tr>
     <td width="60%">
-      Hi! I'm an <b>AI &amp; Data Science undergrad</b> and <b>full stack developer</b> from Udupi, India, obsessed with creating seamless user experiences.
+      Hi! I'm an <b>AI &amp; Data Science undergrad</b> and <b>full stack developer</b> obsessed with creating seamless user experiences.
       <br><br>
       <i>The loop, on repeat:</i><br>
       🔨 <b>Build.</b><br>
